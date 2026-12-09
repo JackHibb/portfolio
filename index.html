@@ -43,8 +43,28 @@ h3 { margin: 1.25rem 0 0.25rem; font-size: 1.1rem; }
 <section>
 <h2>Projects</h2>
 <article>
+<h3>NFL Travel vs. Vegas Win Totals (ISA 401 Final Project)</h3>
+<p class="meta">Team project with Andrew Rauscher and Evan Ticar, Fall 2026. My part: the LLM data extraction.</p>
+<p>Our team asked whether travel hurts NFL teams. My angle was whether the teams that travel the most fall short of what Vegas expected them to win, since a preseason win total already accounts for how good a team is. That dataset did not exist, so I built it. I scraped 12 news articles in R, used an LLM to pull each team's projected travel miles and preseason win total for 2022 to 2024, and joined them to ESPN records: 96 team-seasons, one row each.</p>
+<p>Most of the work was checking the LLM. Every number comes with the exact quote it was read from, a separate rule-based parser agrees on 381 of 383 values, and 17 validation rules run on every knit. I planted six fake errors to test the checks, and all six were caught. The answer was no: travel did not predict beating or missing the win total (r = &minus;0.01), and the most-traveled teams actually beat their totals more often than the least-traveled.</p>
+<ul class="chips">
+<li>R (tidyverse)</li>
+<li>Web scraping (httr2, rvest)</li>
+<li>LLM extraction (ellmer, OpenAI)</li>
+<li>APIs</li>
+<li>Data validation</li>
+<li>Tableau</li>
+</ul>
+<p class="meta">
+<a href="https://github.com/rauscher0726/ISA-401-Final-Project" rel="noopener">Team repository</a> &middot;
+<a href="https://public.tableau.com/app/profile/evan.ticar/viz/ISA401ProjectNFLData/Story1" rel="noopener">Team dashboard</a> &middot;
+<a href="https://public.tableau.com/app/profile/jack.hibbard/viz/jack_travel_vs_vegas_public" rel="noopener">My charts</a> &middot;
+<a href="https://github.com/JackHibb/business_intelligence/tree/main/ISA%20401%20Final%20Project" rel="noopener">My code and data</a>
+</p>
+</article>
+<article>
 <h3>Business Intelligence Coursework Repository</h3>
-<p>The public repository where my ISA 401 business intelligence work lives. Right now it holds the project setup and version history for the course. My BI projects from Fall 2026 will be committed here as I finish them.</p>
+<p>The public repository for my ISA 401 work: a Midwest Airbnb market analysis in R, an Airbnb chat app, and a copy of my part of the final project.</p>
 <ul class="chips">
 <li>Git and GitHub</li>
 <li>R and RStudio</li>
@@ -100,6 +120,8 @@ h3 { margin: 1.25rem 0 0.25rem; font-size: 1.1rem; }
 <li>Microsoft Excel (pivot tables, advanced formulas)</li>
 <li>SQL</li>
 <li>Python</li>
+<li>R and RStudio (tidyverse, R Markdown)</li>
+<li>Tableau</li>
 <li>Git and GitHub</li>
 <li>HTML/CSS</li>
 <li>Stripe checkout integration</li>
@@ -109,6 +131,9 @@ h3 { margin: 1.25rem 0 0.25rem; font-size: 1.1rem; }
 <h3>Analysis</h3>
 <ul class="chips">
 <li>Data collection and cleaning</li>
+<li>Web scraping and APIs</li>
+<li>LLM data extraction with validation</li>
+<li>Data validation rules</li>
 <li>Descriptive statistics</li>
 <li>Database design</li>
 <li>Queries and joins across related tables</li>
@@ -119,7 +144,6 @@ h3 { margin: 1.25rem 0 0.25rem; font-size: 1.1rem; }
 <li>Applied regression analysis (ISA 391)</li>
 <li>Business intelligence and data visualization (ISA 401)</li>
 <li>Enterprise systems (ISA 303)</li>
-<li>R and RStudio</li>
 </ul>
 <h3>Working with people</h3>
 <ul class="chips">
